@@ -1,6 +1,5 @@
 build/
 data/
-results/
 __pycache__/
 *.pyc
 *.bin

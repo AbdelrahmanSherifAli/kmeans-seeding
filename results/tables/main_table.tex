@@ -1,0 +1,65 @@
+\begin{table}[t]
+\centering
+\caption{Main comparison across benchmarks (median over repeated seeds; best SSE and total time per instance in \textbf{bold}).}
+\label{tab:main-results}
+\small
+\begin{tabular}{lrlrrrr}
+\toprule
+Dataset & $k$ & Algorithm & Final SSE & Total (ms) & Seeding (ms) & Iters \\
+\midrule
+synth\_overlapping & 10 & greedy\_kmeans++ & 9.508e+06 & 103.18 & 9.09 & 50.0 \\
+synth\_overlapping & 10 & kmeans++ & 9.415e+06 & 98.28 & 4.07 & 40.0 \\
+synth\_overlapping & 10 & kmeans\_parallel\_1t & \textbf{9.348e+06} & 200.38 & 18.87 & 78.0 \\
+synth\_overlapping & 10 & kmeans\_parallel\_6t & 9.407e+06 & 68.56 & 7.71 & 26.0 \\
+synth\_overlapping & 10 & mlpack\_kpp\_elkan & 9.423e+06 & 270.23 & 0.00 & 0.0 \\
+synth\_overlapping & 10 & mlpack\_kpp\_lloyd & 9.423e+06 & \textbf{65.16} & 0.00 & 0.0 \\
+synth\_overlapping & 10 & multi\_random\_eq\_time & 9.433e+06 & 173.82 & 0.01 & 77.0 \\
+synth\_overlapping & 10 & random & 9.433e+06 & 69.10 & 0.00 & 35.0 \\
+\midrule
+synth\_overlapping & 25 & greedy\_kmeans++ & 6.156e+06 & 213.26 & 24.65 & 43.0 \\
+synth\_overlapping & 25 & kmeans++ & 6.113e+06 & 241.54 & 7.73 & 48.0 \\
+synth\_overlapping & 25 & kmeans\_parallel\_1t & 6.139e+06 & 271.79 & 41.00 & 41.0 \\
+synth\_overlapping & 25 & kmeans\_parallel\_6t & 6.278e+06 & 219.43 & 17.80 & 47.0 \\
+synth\_overlapping & 25 & mlpack\_kpp\_elkan & 6.332e+06 & 552.29 & 0.00 & 0.0 \\
+synth\_overlapping & 25 & mlpack\_kpp\_lloyd & 6.332e+06 & 275.93 & 0.00 & 0.0 \\
+synth\_overlapping & 25 & multi\_random\_eq\_time & \textbf{6.009e+06} & 371.47 & 0.03 & 82.0 \\
+synth\_overlapping & 25 & random & \textbf{6.009e+06} & \textbf{156.18} & 0.01 & 35.0 \\
+\midrule
+synth\_separated & 10 & greedy\_kmeans++ & \textbf{2.251e+08} & 13.05 & 7.06 & 3.0 \\
+synth\_separated & 10 & kmeans++ & 2.406e+08 & 9.88 & 3.96 & 3.0 \\
+synth\_separated & 10 & kmeans\_parallel\_1t & 2.351e+08 & 23.65 & 18.28 & 3.0 \\
+synth\_separated & 10 & kmeans\_parallel\_6t & 2.271e+08 & 13.79 & 7.85 & 3.0 \\
+synth\_separated & 10 & mlpack\_kpp\_elkan & 2.533e+08 & 51.00 & 0.00 & 0.0 \\
+synth\_separated & 10 & mlpack\_kpp\_lloyd & 2.533e+08 & 28.50 & 0.00 & 0.0 \\
+synth\_separated & 10 & multi\_random\_eq\_time & 2.513e+08 & 18.43 & 0.01 & 9.0 \\
+synth\_separated & 10 & random & 2.513e+08 & \textbf{5.74} & 0.00 & 3.0 \\
+\midrule
+synth\_separated & 25 & greedy\_kmeans++ & \textbf{4.791e+05} & 33.81 & 24.57 & 2.0 \\
+synth\_separated & 25 & kmeans++ & \textbf{4.791e+05} & \textbf{17.39} & 8.04 & 2.0 \\
+synth\_separated & 25 & kmeans\_parallel\_1t & \textbf{4.791e+05} & 52.24 & 41.77 & 2.0 \\
+synth\_separated & 25 & kmeans\_parallel\_6t & \textbf{4.791e+05} & 24.49 & 15.50 & 2.0 \\
+synth\_separated & 25 & mlpack\_kpp\_elkan & 8.306e+07 & 480.88 & 0.00 & 0.0 \\
+synth\_separated & 25 & mlpack\_kpp\_lloyd & 9.090e+07 & 306.78 & 0.00 & 0.0 \\
+synth\_separated & 25 & multi\_random\_eq\_time & 6.771e+07 & 170.37 & 0.01 & 39.0 \\
+synth\_separated & 25 & random & 6.771e+07 & 211.55 & 0.01 & 39.0 \\
+\midrule
+uci\_shuttle & 10 & greedy\_kmeans++ & \textbf{1.518e+05} & \textbf{79.68} & 13.43 & 16.0 \\
+uci\_shuttle & 10 & kmeans++ & 1.626e+05 & 91.09 & 5.50 & 23.0 \\
+uci\_shuttle & 10 & kmeans\_parallel\_1t & 1.621e+05 & 116.26 & 40.63 & 22.0 \\
+uci\_shuttle & 10 & kmeans\_parallel\_6t & 1.581e+05 & 84.72 & 11.94 & 21.0 \\
+uci\_shuttle & 10 & mlpack\_kpp\_elkan & 2.140e+05 & 548.45 & 0.00 & 0.0 \\
+uci\_shuttle & 10 & mlpack\_kpp\_lloyd & 2.140e+05 & 117.30 & 0.00 & 0.0 \\
+uci\_shuttle & 10 & multi\_random\_eq\_time & 2.143e+05 & 148.16 & 0.01 & 41.0 \\
+uci\_shuttle & 10 & random & 2.144e+05 & 160.00 & 0.01 & 41.0 \\
+\midrule
+uci\_shuttle & 25 & greedy\_kmeans++ & \textbf{4.498e+04} & 273.53 & 49.15 & 26.0 \\
+uci\_shuttle & 25 & kmeans++ & 4.710e+04 & \textbf{252.27} & 12.51 & 29.0 \\
+uci\_shuttle & 25 & kmeans\_parallel\_1t & 4.799e+04 & 293.82 & 90.07 & 24.0 \\
+uci\_shuttle & 25 & kmeans\_parallel\_6t & 4.799e+04 & 268.58 & 28.32 & 28.0 \\
+uci\_shuttle & 25 & mlpack\_kpp\_elkan & 1.140e+05 & 1096.27 & 0.00 & 0.0 \\
+uci\_shuttle & 25 & mlpack\_kpp\_lloyd & 1.149e+05 & 486.51 & 0.00 & 0.0 \\
+uci\_shuttle & 25 & multi\_random\_eq\_time & 1.188e+05 & 397.46 & 0.01 & 47.0 \\
+uci\_shuttle & 25 & random & 1.188e+05 & 400.19 & 0.02 & 45.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
